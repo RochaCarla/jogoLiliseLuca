@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>PIXEL KOMBAT — Elise vs Luca</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  html,body{margin:0;height:100%;background:#07070d;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;font-family:'Courier New',monospace}
+  #wrap{position:relative;line-height:0}
+  canvas{display:block;width:min(96vw,170vh);aspect-ratio:16/9;image-rendering:pixelated;image-rendering:crisp-edges;background:#000;border:4px solid #1c1c2c;box-shadow:0 0 50px rgba(90,40,180,.45)}
+  #scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(0,0,0,.16) 0 1px,transparent 1px 3px)}
+  #hint{margin-top:10px;color:#7d7da6;font-size:12px;letter-spacing:.5px;text-align:center;line-height:1.5}
+  #hint b{color:#bdbde0}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="scan"></div>
+</div>
+<div id="hint">
+  <b>P1:</b> A/D mover &nbsp;·&nbsp; W pular &nbsp;·&nbsp; S defender &nbsp;·&nbsp; F soco &nbsp;·&nbsp; G chute &nbsp;·&nbsp; H especial
+  <br><b>P2:</b> ←/→ mover &nbsp;·&nbsp; ↑ pular &nbsp;·&nbsp; ↓ defender &nbsp;·&nbsp; K/J soco &nbsp;·&nbsp; L chute &nbsp;·&nbsp; Ç especial
+  <br><b>ENTER</b> confirma &nbsp;·&nbsp; <b>M</b> som &nbsp;·&nbsp; <b>P</b> pausa &nbsp;·&nbsp; <b>ESC</b> volta ao título
+</div>
+<script src="sprites.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
